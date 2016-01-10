@@ -25,6 +25,7 @@ The first two goals are to synthesize smooth and natural looking motion data tha
 2.) Work Breakdown and Task Time Estimates
 
 Task                            Date                    Member
+
 Implement SLERP	                Jan 11 – Feb 01	        Bicheng	Xiaocong	
 Apply Joint Limits on BVH file	Jan 11 – Feb 01	        Xuping	Xiaocong	
 Combine Task 1 & Task 2	        Feb 02 – Feb 05	        Bicheng	Xuping Xiaocong
